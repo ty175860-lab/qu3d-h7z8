@@ -6,6 +6,12 @@
 https://raw.githubusercontent.com/ty175860-lab/qu3d-h7z8/main/all.md
 ```
 
+抓不到就换这条（CDN 镜像，国内通常更快）：
+
+```
+https://cdn.jsdelivr.net/gh/ty175860-lab/qu3d-h7z8@main/all.md
+```
+
 ## 里面有什么
 
 | 文件 | 内容 |
